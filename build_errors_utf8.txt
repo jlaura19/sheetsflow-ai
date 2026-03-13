@@ -1,0 +1,5 @@
+﻿src/components/ai/MagicModal.tsx(2,71): error TS6133: 'AlertCircle' is declared but its value is never read.
+src/components/ai/MagicModal.tsx(16,10): error TS6133: 'isBackendAvailable' is declared but its value is never read.
+src/components/workspace/Grid.tsx(34,51): error TS2345: Argument of type '{ destroyEvents: boolean; }' is not assignable to parameter of type 'boolean | undefined'.
+src/components/workspace/Grid.tsx(76,57): error TS2345: Argument of type '{ destroyEvents: boolean; }' is not assignable to parameter of type 'boolean | undefined'.
+src/hooks/useBackendStatus.ts(12,11): error TS2353: Object literal may only specify known properties, and 'timeout' does not exist in type 'RequestInit'.
